@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ثبت سفارش مبل | رویال هوم</title>
+  <!-- وصل کردن فایل استایل -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- بخش هدر و منوی بالای سایت -->
+  <header>
+    <div class="navbar">
+      <!-- لوگو و نام فروشگاه -->
+      <a href="index.html" class="logo">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
+          <rect x="2" y="2" width="36" height="36" rx="8" stroke="#c8b58e" stroke-width="2"/>
+          <path d="M10 21L20 12L30 21V30H23V23H17V30H10V21Z" stroke="#c8b58e" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <div class="logo_text">
+          <strong>RoyalHome</strong>
+          <span>Furniture & Decor</span>
+        </div>
+      </a>
+
+      <!-- لینک های صفحات -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">صفحه اصلی</a></li>
+        <li><a href="products.html">لیست اجناس</a></li>
+        <li><a href="details.html">جزئیات و جهیزیه</a></li>
+        <li><a href="order.html" class="active">ثبت سفارش</a></li>
+        <li><a href="about.html">درباره ما</a></li>
+      </ul>
+
+      <!-- دکمه سفارش و منوی موبایل -->
+      <div class="nav-tools">
+        <a href="order.html" class="btn-pill">سفارش سریع ←</a>
+        <button class="menu-btn" id="menu-btn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- بنر بالای صفحه ثبت سفارش -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>ثبت سفارش آنلاین مبل و فرنیچر</h1>
+      <p>مشخصات دلخواه خود را انتخاب کنید؛ همکاران ما جهت هماهنگی نهایی و اعلام زمان تحویل با شما تماس می‌گیرند</p>
+    </div>
+  </section>
+
+  <!-- بخش اصلی فورم سفارش و فاکتور -->
+  <section class="section">
+    <div class="container">
+      <div class="order-layout">
+        <!-- باکس سمت راست: فورم پر کردن مشخصات -->
+        <div class="box-panel">
+          <form id="order-form">
+            <div class="form-2col">
+              <!-- نام مشتری -->
+              <div class="f-group">
+                <label for="cust-name">نام و تخلص مشتری:</label>
+                <input type="text" id="cust-name" placeholder="نام تان را وارد کنید" required>
+              </div>
+
+              <!-- شماره تماس -->
+              <div class="f-group">
+                <label for="cust-phone">شماره تماس (موبایل):</label>
+                <input type="tel" id="cust-phone" placeholder="0700123456" required>
+              </div>
+
+              <!-- انتخاب مدل مبل یا پکیج -->
+              <div class="f-group">
+                <label for="product-select">انتخاب ست مبل یا پکیج:</label>
+                <select id="product-select">
+                  <option value="44000" data-title="ست مبل سلطنتی الماس">ست مبل سلطنتی الماس (۴۴,۰۰۰ افغانی)</option>
+                  <option value="35700" data-title="ست مبل ال شکل رویال">ست مبل ال شکل رویال (۳۵,۷۰۰ افغانی)</option>
+                  <option value="38000" data-title="میز نانخوری پامیر">میز نانخوری ۸ نفره پامیر (۳۸,۰۰۰ افغانی)</option>
+                  <option value="99000" data-title="پکیج جهیزیه معیاری">پکیج جهیزیه معیاری طلایی (۹۹,۰۰۰ افغانی)</option>
+                  <option value="135000" data-title="پکیج جهیزیه شاهانه">پکیج جهیزیه شاهانه VIP (۱۳۵,۰۰۰ افغانی)</option>
+                </select>
+              </div>
+
+              <!-- انتخاب تعداد -->
+              <div class="f-group">
+                <label for="qty-input">تعداد ست:</label>
+                <input type="number" id="qty-input" value="1" min="1" max="10">
+              </div>
+
+              <!-- انتخاب جنس پارچه -->
+              <div class="f-group">
+                <label for="fabric-select">انتخاب جنس پارچه (تکه):</label>
+                <select id="fabric-select">
+                  <option value="مخمل نانو ضدلک">مخمل نانو ضدلک ترک</option>
+                  <option value="کتان بافت‌دار">کتان بافت‌دار درجه یک</option>
+                  <option value="چرم مصنوعی لوکس">چرم مصنوعی لوکس</option>
+                  <option value="شانل برجسته">شانل برجسته سلطنتی</option>
+                </select>
+              </div>
+
+              <!-- انتخاب نوع چوب -->
+              <div class="f-group">
+                <label for="wood-select">انتخاب نوع چوب:</label>
+                <select id="wood-select">
+                  <option value="0" data-name="چوب راش">چوب راش (قیمت پایه)</option>
+                  <option value="5000" data-name="چوب چهارمغز">چوب خالص چهارمغز (+۵,۰۰۰ افغانی)</option>
+                  <option value="3000" data-name="چوب بلوط">چوب بلوط (+۳,۰۰۰ افغانی)</option>
+                </select>
+              </div>
+              <!-- دایره های انتخاب رنگ پارچه -->
+              <div class="f-group full">
+                <label>انتخاب رنگ پارچه:</label>
+                <div class="colors-row">
+                  <label class="color-opt" title="سبز زمردی">
+                    <input type="radio" name="fabricColor" value="سبز زمردی" checked>
+                    <span class="swatch c-green"></span>
+                  </label>
+                  <label class="color-opt" title="کرم استخوانی">
+                    <input type="radio" name="fabricColor" value="کرم استخوانی">
+                    <span class="swatch c-cream"></span>
+                  </label>
+                  <label class="color-opt" title="طوسی تیره">
+                    <input type="radio" name="fabricColor" value="طوسی تیره">
+                    <span class="swatch c-gray"></span>
+                  </label>
+                  <label class="color-opt" title="قهوه‌ای چوبی">
+                    <input type="radio" name="fabricColor" value="قهوه‌ای چوبی">
+                    <span class="swatch c-brown"></span>
+                  </label>
+                  <label class="color-opt" title="سرمه‌ای سلطنتی">
+                    <input type="radio" name="fabricColor" value="سرمه‌ای سلطنتی">
+                    <span class="swatch c-navy"></span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- انتخاب روش پرداخت -->
+              <div class="f-group">
+                <label for="payment-select">روش پرداخت:</label>
+                <select id="payment-select">
+                  <option value="پرداخت نقدی هنگام تحویل">پرداخت نقدی هنگام تحویل در منزل</option>
+                  <option value="۴۰٪ بیعانه + مابقی هنگام تحویل">۴۰٪ بیعانه + مابقی هنگام تحویل</option>
+                  <option value="انتقال بانکی (عزیزی / اسلامی بانک)">انتقال بانکی (عزیزی / اسلامی بانک)</option>
+                </select>
+              </div>
+
+              <!-- انتخاب ولایت -->
+              <div class="f-group">
+                <label for="city-select">ولایت:</label>
+                <select id="city-select">
+                  <option value="کابل">کابل (انتقال رایگان)</option>
+                  <option value="هرات">هرات</option>
+                  <option value="بلخ (مزار شریف)">بلخ (مزار شریف)</option>
+                  <option value="قندهار">قندهار</option>
+                  <option value="ننگرهار">ننگرهار</option>
+                </select>
+              </div>
+
+              <!-- آدرس دقیق تحویل -->
+              <div class="f-group full">
+                <label for="cust-address">آدرس دقیق تحویل (ناحیه، سرک، شماره خانه):</label>
+                <textarea id="cust-address" rows="2" placeholder="مثلاً: کابل، ناحیه چهارم، سرک تایمنی، کوچه سوم..." required></textarea>
+              </div>
+
+              <!-- توضیحات اضافی مشتری -->
+              <div class="f-group full">
+                <label for="cust-note">توضیحات یا سفارش خاص (اختیاری):</label>
+                <input type="text" id="cust-note" placeholder="مثلاً: تغییر در ابعاد کاناپه یا نوع پایه...">
+              </div>
+            </div>
+
+            <!-- دکمه ثبت نهایی -->
+            <button type="submit" class="btn-pill">ثبت نهایی سفارش ←</button>
+          </form>
+
+          <!-- پیام تایید بعد از ثبت سفارش -->
+          <div class="alert-ok" id="order-success">
+            سفارش شما با موفقیت ثبت شد! همکاران بخش فروش ما جهت بررسی جزئیات و هماهنگی زمان تحویل به زودی با شما تماس می‌گیرند.
+          </div>
+        </div>
+
+        <!-- باکس سمت چپ: خلاصه قیمت و اطلاع رسانی -->
+        <div class="box-panel">
+          <h3 class="about-heading">خلاصه سفارش شما</h3>
+          <div class="q-row">
+            <span>تعداد انتخابی:</span>
+            <strong id="sum-qty">۱ ست</strong>
+          </div>
+          <div class="q-row">
+            <span>هزینه انتقال در کابل:</span>
+            <strong>رایگان</strong>
+          </div>
+          <div class="q-row">
+            <span>ضمانت‌نامه رسمی:</span>
+            <strong>۵ سال کتبی</strong>
+          </div>
+          <div class="q-row">
+            <span>مبلغ قابل پرداخت:</span>
+            <strong id="total-price">۴۴,۰۰۰ افغانی</strong>
+          </div>
+
+          <!-- یادداشت نحوه تماس همکاران -->
+          <div class="info-notice">
+            <strong>نحوه هماهنگی و تحویل:</strong><br>
+            پس از ثبت این فورم، کارشناسان ما جهت تایید رنگ و پارچه، بررسی جزئیات و اعلام تاریخ دقیق آماده‌سازی و تحویل با شماره شما تماس می‌گیرند.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- بخش فوتر پایین سایت -->
+  <footer>
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <h4>RoyalHome</h4>
+          <p>ارائه‌دهنده مبلمان مدرن و کلاسیک با چوب خالص و ضمانت معتبر در سراسر افغانستان.</p>
+        </div>
+        <div>
+          <h4>لینک‌های سریع</h4>
+          <ul>
+            <li><a href="index.html">صفحه اصلی</a></li>
+            <li><a href="products.html">لیست اجناس</a></li>
+            <li><a href="details.html">پکیج‌های جهیزیه</a></li>
+            <li><a href="about.html">درباره ما</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>تماس با ما</h4>
+          <ul>
+            <li>کابل، شهر نو، چهارراهی انصاری</li>
+            <li>شماره تماس: 0722233344</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © ۲۰۲۶ تمامی حقوق برای رویال هوم محفوظ است.
+      </div>
+    </div>
+  </footer>
+
+  <!-- وصل کردن فایل جاوا اسکریپت -->
+  <script src="js/main.js"></script>
+</body>
+</html>

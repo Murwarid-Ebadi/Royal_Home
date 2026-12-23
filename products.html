@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لیست اجناس | رویال هوم</title>
+    <!-- وصل کردن فایل استایل -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- بخش هدر و منوی بالای سایت -->
+    <header>
+        <div class="navbar">
+            <!-- لوگو و نام فروشگاه -->
+            <a href="index.html" class="logo">
+                 <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
+                 <rect x="2" y="2" width="36" height="36" rx="8" stroke="#c8b58e" stroke-width="2"/>
+                 <path d="M10 21L20 12L30 21V30H23V23H17V30H10V21Z" stroke="#c8b58e" stroke-width="2" stroke-linejoin="round"/></svg>
+                 <div class="logo_text">
+                    <strong>RoyalHome</strong>
+                    <span>Furniture & Decor</span>
+                 </div>
+            </a>
+
+         <!-- لینک صفحات سایت -->
+         <ul class="nav-links" id="nav-links">
+           <li><a href="index.html">صفحه اصلی</a></li>
+           <li><a href="products.html" class="active">لیست اجناس</a></li>
+           <li><a href="details.html">جزئیات و جهیزیه</a></li>
+           <li><a href="order.html">ثبت سفارش</a></li>
+           <li><a href="about.html">درباره ما</a></li>
+         </ul>
+
+         <!-- دکمه سفارش و منوی موبایل -->
+         <div class="nav-tools">
+           <a href="order.html" class="btn-pill">سفارش سریع ←</a>
+           <button class="menu-btn" id="menu-btn">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- بنر بالای صفحه لیست اجناس -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>لیست کامل مبل و فرنیچر</h1>
+        <p>نمایش ۹ ست برتر مبل و فرنیچر با ابعاد دقیق، نوع چوب و قیمت به افغانی</p>
+      </div>
+    </section>
+
+    <!-- بخش نمایش و فیلتر محصولات -->
+    <section class="section">
+      <div class="container">
+        <!-- دکمه‌های انتخاب دسته بندی -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">همه اجناس (۹)</button>
+          <button class="filter-btn" data-filter="comfort">مبل راحتی و ال</button>
+          <button class="filter-btn" data-filter="classic">مبل کلاسیک و سلطنتی</button>
+          <button class="filter-btn" data-filter="dining">میز نانخوری و سرویس</button>
+        </div>
+
+        <!-- گرید سه ستونه کارت های مبل -->
+        <div class="cards-grid" id="catalog-grid">
+          <!-- کارت محصول اول -->
+          <div class="item-card" data-cat="classic">
+            <img src="images/2.jpg" alt="ست مبل الماس">
+            <div class="item-body">
+              <span class="sub-label">مبل سلطنتی ۷ نفره</span>
+              <h3>ست مبل سلطنتی الماس</h3>
+              <!-- مشخصات چوب و ابعاد -->
+              <div class="specs-box">
+                <span><strong>جنس چوب:</strong> چوب خالص چهارمغز</span>
+                <span><strong>ابعاد:</strong> کاناپه ۲۳۰×۹۰ | تک‌نفره ۸۵×۸۰ سانتی</span>
+              </div>
+              <p class="price-line"><strong>۴۴,۰۰۰ افغانی</strong></p>
+              <a href="details.html" class="btn-pill">جزئیات و زوایا ←</a>
+            </div>
+          </div>
+
+          <!-- کارت محصول دوم -->
+          <div class="item-card" data-cat="comfort">
+            <img src="images/4.jpg" alt="مبل ال رویال">
+            <div class="item-body">
+              <span class="sub-label">مبل راحتی مدرن</span>
+              <h3>ست مبل ال شکل رویال</h3>
+              <div class="specs-box">
+                <span><strong>جنس چوب:</strong> چوب راش گرجستان</span>
+                <span><strong>ابعاد:</strong> ۲۸۰ × ۱۹۰ سانتی‌متر</span>
+              </div>
+              <p class="price-line"><strong>۳۵,۷۰۰ افغانی</strong></p>
+              <a href="details.html" class="btn-pill">جزئیات و زوایا ←</a>
+            </div>
+          </div>
+
+          <!-- کارت محصول سوم -->
+          <div class="item-card" data-cat="dining">
+            <img src="images/5.jpg" alt="میز نانخوری پامیر">
+            <div class="item-body">
+              <span class="sub-label">ست میز نانخوری ۸ نفره</span>
+              <h3>میز نانخوری کلاسیک پامیر</h3>
+              <div class="specs-box">
+                <span><strong>جنس چوب:</strong> چوب چهارمغز و روکش طبیعی</span>
+                <span><strong>ابعاد میز:</strong> ۲۲۰ × ۱۰۰ × ۷۸ سانتی‌متر</span>
+              </div>
+              <p class="price-line"><strong>۳۸,۰۰۰ افغانی</strong></p>
+              <a href="details.html" class="btn-pill">جزئیات و زوایا ←</a>
+            </div>
+          </div>
+
+          <!-- کارت محصول چهارم -->
+          <div class="item-card" data-cat="comfort">
+            <img src="images/7.jpg" alt="مبل زمرد">
+            <div class="item-body">
+              <span class="sub-label">مبل راحتی ۷ نفره</span>
+              <h3>ست مبل راحتی زمرد</h3>
+              <div class="specs-box">
+                <span><strong>جنس چوب:</strong> چوب راش و پایه طلایی</span>
+                <span><strong>ابعاد:</strong> کاناپه ۲۲۰×۸۸ | دونفره ۱۶۵×۸۸ سانتی</span>
+              </div>
+              <p class="price-line"><strong>۳۹,۵۰۰ افغانی</strong></p>
+              <a href="details.html" class="btn-pill">جزئیات و زوایا ←</a>
+            </div>
+          </div>
+
+          <!-- کارت محصول پنجم -->
+          <div class="item-card" data-cat="classic">
+            <img src="images/8.jpg" alt="مبل ویکتوریا">
+            <div class="item-body">
+              <span class="sub-label">مبل نیمه‌کلاسیک ۸ نفره</span>
+              <h3>ست مبل ویکتوریا</h3>
+              <div class="specs-box">
+                <span><strong>جنس چوب:</strong> چوب خالص چهارمغز</span>
+                <span><strong>ابعاد:</strong> کاناپه ۲۴۰×۹۲ | تک‌نفره ۹۰×۸۵ سانتی</span>
+              </div>
+              <p class="price-line"><strong>۵۲,۰۰۰ افغانی</strong></p>
+              <a href="details.html" class="btn-pill">جزئیات و زوایا ←</a>
+            </div>
+          </div>
+
+          <!-- کارت محصول ششم -->
+          <div class="item-card" data-cat="dining">
+            <img src="images/9.jpg" alt="تخت خواب آریا">
+            <div class="item-body">
+              <span class="sub-label">سرویس اتاق خواب دونفره</span>
+              <h3>تخت خواب لوکس آریا</h3>
+              <div class="specs-box">
+                <span><strong>جنس چوب:</strong> چوب راش و MDF ضدخش</span>
+                <span><strong>ابعاد تخت:</strong> ۲۰۰ × ۱۸۰ سانتی‌متر</span>
+              </div>
+              <p class="price-line"><strong>۳۲,۰۰۰ افغانی</strong></p>
+              <a href="details.html" class="btn-pill">جزئیات و زوایا ←</a>
+            </div>
+          </div>
+
+          <!-- کارت محصول هفتم -->
+          <div class="item-card" data-cat="comfort">
+            <img src="images/10.jpg" alt="مبل چستر">
+            <div class="item-body">
+              <span class="sub-label">مبل چستر ۷ نفره</span>
+              <h3>ست مبل چستر فیلد</h3>
+              <div class="specs-box">
+                <span><strong>جنس چوب:</strong> چوب بلوط مقاوم</span>
+                <span><strong>ابعاد:</strong> کاناپه ۲۲۵×۹۵ | تک‌نفره ۹۵×۹۰ سانتی</span>
+              </div>
+              <p class="price-line"><strong>۴۶,۵۰۰ افغانی</strong></p>
+              <a href="details.html" class="btn-pill">جزئیات و زوایا ←</a>
+            </div>
+          </div>
+
+          <!-- کارت محصول هشتم -->
+          <div class="item-card" data-cat="classic">
+            <img src="images/11.jpg" alt="نیم ست هرات">
+            <div class="item-body">
+              <span class="sub-label">نیم‌ست پذیرایی ۴ نفره</span>
+              <h3>نیم‌ست کلاسیک هرات</h3>
+              <div class="specs-box">
+                <span><strong>جنس چوب:</strong> چوب چهارمغز منبت‌کاری</span>
+                <span><strong>ابعاد:</strong> کاناپه ۱۹۰×۸۵ | صندلی ۸۰×۷۵ سانتی</span>
+              </div>
+              <p class="price-line"><strong>۲۸,۰۰۰ افغانی</strong></p>
+              <a href="details.html" class="btn-pill">جزئیات و زوایا ←</a>
+            </div>
+          </div>
+
+          <!-- کارت محصول نهم -->
+          <div class="item-card" data-cat="dining">
+            <img src="images/13.jpg" alt="میز جلو مبلی">
+            <div class="item-body">
+              <span class="sub-label">ست میز وسط و ۳ عسلی</span>
+              <h3>میز جلو مبلی مدرن</h3>
+              <div class="specs-box">
+                <span><strong>جنس چوب:</strong> چوب راش و سنگ طرح مرمر</span>
+                <span><strong>ابعاد میز اصلی:</strong> ۱۲۰ × ۷۰ × ۴۵ سانتی‌متر</span>
+              </div>
+              <p class="price-line"><strong>۱۴,۵۰۰ افغانی</strong></p>
+              <a href="details.html" class="btn-pill">جزئیات و زوایا ←</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش فوتر پایین سایت -->
+    <footer>
+      <div class="container">
+        <div class="footer-cols">
+          <div>
+            <h4>RoyalHome</h4>
+            <p>ارائه‌دهنده مبلمان مدرن و کلاسیک با چوب خالص و ضمانت معتبر در سراسر افغانستان.</p>
+          </div>
+          <div>
+            <h4>لینک‌های سریع</h4>
+            <ul>
+              <li><a href="index.html">صفحه اصلی</a></li>
+              <li><a href="products.html">لیست اجناس</a></li>
+              <li><a href="details.html">پکیج‌های جهیزیه</a></li>
+              <li><a href="about.html">درباره ما</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>تماس با ما</h4>
+            <ul>
+              <li>کابل، شهر نو، چهارراهی انصاری</li>
+              <li>شماره تماس: 0722233344</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          © ۲۰۲۶ تمامی حقوق برای رویال هوم محفوظ است.
+        </div>
+      </div>
+    </footer>
+
+    <!-- وصل کردن فایل جاوا اسکریپت -->
+    <script src="js/main.js"></script>    
+</body>
+</html>

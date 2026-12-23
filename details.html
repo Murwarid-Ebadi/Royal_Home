@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جزئیات محصول و پکیج جهیزیه | رویال هوم</title>
+  <!-- وصل کردن فایل استایل -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- بخش هدر و منوی بالای سایت -->
+  <header>
+    <div class="navbar">
+      <!-- لوگو و نام فروشگاه -->
+      <a href="index.html" class="logo">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
+          <rect x="2" y="2" width="36" height="36" rx="8" stroke="#c8b58e" stroke-width="2"/>
+          <path d="M10 21L20 12L30 21V30H23V23H17V30H10V21Z" stroke="#c8b58e" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <div class="logo_text">
+          <strong>RoyalHome</strong>
+          <span>Furniture & Decor</span>
+        </div>
+      </a>
+
+      <!-- لینک های صفحات -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">صفحه اصلی</a></li>
+        <li><a href="products.html">لیست اجناس</a></li>
+        <li><a href="details.html" class="active">جزئیات و جهیزیه</a></li>
+        <li><a href="order.html">ثبت سفارش</a></li>
+        <li><a href="about.html">درباره ما</a></li>
+      </ul>
+
+      <!-- دکمه سفارش و منوی موبایل -->
+      <div class="nav-tools">
+        <a href="order.html" class="btn-pill">سفارش سریع ←</a>
+        <button class="menu-btn" id="menu-btn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- بنر بالای صفحه جزئیات -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>جزئیات محصول و پکیج‌های جهیزیه</h1>
+      <p>مشاهده زوایای مختلف مبل، بررسی کیفیت ساخت و مقایسه پکیج‌های کامل عروس و داماد</p>
+    </div>
+  </section>
+
+  <!-- بخش گالری عکس ها و بررسی کیفیت -->
+  <section class="section">
+    <div class="container">
+      <div class="details-grid">
+        <!-- ستون اول: گالری عکس ها از چهار زاویه -->
+        <div>
+          <!-- عکس بزرگ اصلی -->
+          <div class="main-img-box">
+            <img id="main-view" src="images/123.jpg" alt="نمای اصلی ست مبل">
+          </div>
+          <p class="text-muted-p">روی عکس‌های کوچک کلیک کنید تا زوایای مختلف را ببینید:</p>
+
+          <!-- چهار عکس کوچک پایین گالری -->
+          <div class="thumbs-row">
+            <div class="thumb active" data-src="images/123.jpg">
+              <img src="images/123.jpg" alt="نمای روبرو">
+            </div>
+            <div class="thumb" data-src="images/کنار.jpg">
+              <img src="images/front.jpg" alt="زاویه کناری">
+            </div>
+            <div class="thumb" data-src="images/چوب.jpg">
+              <img src="images/wood.jpg" alt="نمای پایه و چوب">
+            </div>
+            <div class="thumb" data-src="images/پیش رو.jpg">
+              <img src="images/254.jpg" alt="چیدمان در صالون">
+            </div>
+          </div>
+        </div>
+
+        <!-- ستون دوم: بررسی کیفیت و مشخصات مبل -->
+        <div>
+          <span class="sub-label">— بررسی تخصصی کیفیت —</span>
+          <h2 class="about-heading">ست مبل سلطنتی ۷ نفره الماس</h2>
+          <p class="text-muted-p">ساخته شده با ظرافت دست استادکاران مجرب؛ ترکیبی از استحکام چوب خالص چهارمغز و راحتی فوم سرد طبی.</p>
+
+          <!-- باکس شاخص های کیفیت -->
+          <div class="quality-card">
+            <h4>شاخص‌های کیفیت ساخت:</h4>
+            <div class="q-row">
+              <span>جنس اسکلت و کلاف:</span>
+              <strong>چوب خالص چهارمغز خشک‌شده</strong>
+            </div>
+            <div class="q-row">
+              <span>نوع فوم و اسفنج نشیمن:</span>
+              <strong>فوم سرد طبی ۳۵ کیلویی (ضد نشست)</strong>
+            </div>
+            <div class="q-row">
+              <span>جنس پارچه (تکه):</span>
+              <strong>مخمل نانو ترک (ضدلک و قابل شستشو)</strong>
+            </div>
+            <div class="q-row">
+              <span>پوشش رنگ چوب:</span>
+              <strong>پلی‌اورتان براق مقاوم در برابر خش</strong>
+            </div>
+            <div class="q-row">
+              <span>ضمانت‌نامه کتبی:</span>
+              <strong>۵ سال اسکلت چوبی + ۲ سال فوم و دوخت</strong>
+            </div>
+          </div>
+
+          <!-- قیمت و دکمه سفارش -->
+          <p class="price-line">
+            <span>قیمت نهایی ست کامل:</span>
+            <strong>۴۴,۰۰۰ افغانی</strong>
+          </p>
+          <a href="order.html" class="btn-pill">سفارش این مدل با رنگ دلخواه ←</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- بخش جدول مقایسه پکیج های جهیزیه -->
+  <section class="section section-beige">
+    <div class="container">
+      <div class="section-title">
+        <span class="sub-label">پیشنهاد ویژه عروس و داماد</span>
+        <h2>جدول مقایسه پکیج‌های کامل جهیزیه</h2>
+        <p>با انتخاب پکیج جهیزیه، تا ۱۵٪ تخفیف ویژه و انتقال رایگان در شهر کابل دریافت کنید</p>
+      </div>
+
+      <!-- جدول مقایسه سه پکیج -->
+      <div class="table-wrap">
+        <table class="data-table">
+          <!-- سرستون های جدول -->
+          <thead>
+            <tr>
+              <th>اقلام و ویژگی‌های پکیج</th>
+              <th>پکیج اقتصادی (نقره‌ای)</th>
+              <th>پکیج معیاری (طلایی - پرفروش)</th>
+              <th>پکیج شاهانه (VIP)</th>
+            </tr>
+          </thead>
+          <!-- ردیف های مقایسه پکیج ها -->
+          <tbody>
+            <tr>
+              <td><strong>ست مبل پذیرایی</strong></td>
+              <td>مبل راحتی ۷ نفره</td>
+              <td class="col-vip">مبل نیمه‌کلاسیک ۸ نفره</td>
+              <td>مبل سلطنتی ۹ نفره منبت‌کاری</td>
+            </tr>
+            <tr>
+              <td><strong>ست میز نانخوری</strong></td>
+              <td>۴ نفره چوب راش</td>
+              <td class="col-vip">۶ نفره چوب چهارمغز</td>
+              <td>۸ نفره سلطنتی چوب چهارمغز</td>
+            </tr>
+            <tr>
+              <td><strong>سرویس اتاق خواب</strong></td>
+              <td>تخت دونفره + ۲ پاتختی</td>
+              <td class="col-vip">تخت + میز آرایش + کمد لباس</td>
+              <td>سرویس کامل + تشک طبی فنری</td>
+            </tr>
+            <tr>
+              <td><strong>میز وسط و عسلی</strong></td>
+              <td>۱ میز وسط ساده</td>
+              <td class="col-vip">۱ میز وسط + ۳ عدد عسلی</td>
+              <td>ست کامل طرح سنگ مرمر</td>
+            </tr>
+            <tr>
+              <td><strong>انتخاب رنگ پارچه و چوب</strong></td>
+              <td>۵ رنگ آماده</td>
+              <td class="col-vip">انتخاب آزاد از ۲۰ رنگ</td>
+              <td>سفارشی‌سازی کامل به سلیقه شما</td>
+            </tr>
+            <tr>
+              <td><strong>مدت ضمانت‌نامه</strong></td>
+              <td>۳ سال ضمانت کتبی</td>
+              <td class="col-vip">۵ سال ضمانت طلایی</td>
+              <td>۷ سال ضمانت بی‌قیدوشرط</td>
+            </tr>
+            <tr>
+              <td><strong>قیمت کل پکیج</strong></td>
+              <td><strong>۷۵,۰۰۰ افغانی</strong></td>
+              <td class="col-vip">۹۹,۰۰۰ افغانی</td>
+              <td><strong>۱۳۵,۰۰۰ افغانی</strong></td>
+            </tr>
+            <tr>
+              <td><strong>ثبت سفارش</strong></td>
+              <td><a href="order.html" class="btn-pill">انتخاب پکیج</a></td>
+              <td class="col-vip"><a href="order.html" class="btn-pill">انتخاب پکیج</a></td>
+              <td><a href="order.html" class="btn-pill">انتخاب پکیج</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- بخش فوتر پایین سایت -->
+  <footer>
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <h4>RoyalHome</h4>
+          <p>ارائه‌دهنده مبلمان مدرن و کلاسیک با چوب خالص و ضمانت معتبر در سراسر افغانستان.</p>
+        </div>
+        <div>
+          <h4>لینک‌های سریع</h4>
+          <ul>
+            <li><a href="index.html">صفحه اصلی</a></li>
+            <li><a href="products.html">لیست اجناس</a></li>
+            <li><a href="details.html">پکیج‌های جهیزیه</a></li>
+            <li><a href="about.html">درباره ما</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>تماس با ما</h4>
+          <ul>
+            <li>کابل، شهر نو، چهارراهی انصاری</li>
+            <li>شماره تماس: 0722233344</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © ۲۰۲۶ تمامی حقوق برای رویال هوم محفوظ است.
+      </div>
+    </div>
+  </footer>
+
+  <!-- وصل کردن فایل جاوا اسکریپت -->
+  <script src="js/main.js"></script>
+</body>
+</html>
